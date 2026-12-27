@@ -1,0 +1,8 @@
+name = "pathos-api-v2"
+main = "worker.js"
+compatibility_date = "2026-12-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pathos_db"
+database_id = "1001856e-dc55-414a-ad7a-102cd8120f9f"
